@@ -1,0 +1,9 @@
+__pycache__/
+*.png
+*.npz
+*.msh
+*.pdf
+*.mp4
+.idea/
+.ipynb_checkpoints/
+.vscode/
